@@ -1,0 +1,193 @@
+/* Corpo do site */
+body {
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image:url(imagem/painel-homem123.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+/* Cabeçalho */
+header{
+   background-color: rgb(15, 2, 2);
+   color: rgb(250, 56, 56); 
+   text-align: center;
+}
+
+/* Menu */
+nav{
+margin-top: 10px;
+}
+
+nav a{
+   color:aliceblue;
+   text-decoration: none;
+   margin: 0 10px;
+}
+
+nav a:hover{
+text-decoration: none;
+color:rgb(250, 9, 9);
+}
+
+/* Conteudo principal*/
+main{
+  padding: 30px;
+}
+
+/* Secões */
+section{
+    background-color: rgba(252, 65, 65, 0.836);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/* titulos */
+h1{
+   margin: 0%;
+}
+
+h2{
+ color: rgb(0, 0, 0);
+}
+
+/* listas */
+ul, ol{
+   padding-left: 40px;
+}
+
+/* tabela */
+table{
+   width: 100%;
+   
+}
+
+th, td{
+  border: 1px solid rgb(245, 75, 103);
+  padding: 10px;
+  text-align: left;
+}
+
+th{
+   background-color: #e99393;
+   color: rgb(97, 43, 43)
+}
+
+* Formulário */
+    form{
+     display: block;
+   }
+
+   input, textarea, select{
+     width: 100%;
+     padding: 8px;
+     margin-bottom: 10px;
+     border: 1px rgb(245, 58, 58);
+     border-radius: 5px;
+}
+
+/* Botão */
+button{
+   background-color: #eb2e2e;
+   color: #e99b9b;
+   padding: 10px;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+}
+button:hover{
+   background-color: #eb2e2e;
+   color:#0a0303;
+}
+
+/* rodapé */
+footer{
+   background-color: #8a0909;
+   color: rgb(12, 2, 2);
+   text-align: center;
+   padding: 10px;
+}
+
+/* imagens */
+img{
+   max-width: 200px;
+   border-radius: 200px;
+
+}
+/* Resposividade */
+
+@media (max-width: 768px) {
+
+
+  
+   /* body */
+   body {padding: 10px;} 
+
+   header {
+      text-align: center;
+      padding: 10px;
+   
+   }
+   h1 {
+      font-size: 28px;
+   }
+   h2 {
+      font-size: 22px;
+   }
+   h3 {
+      font-size: 18px;
+   }
+   p {
+      font-size: 15px;
+      line-height: 1,5;
+   }
+
+   nav{
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+   }
+   nav a{
+      display: block;
+      padding: 10px;
+      background-color: #fd5757;
+      border-radius: 5px;
+   }
+
+    section {
+ 
+        padding: 15px;
+        margin-bottom: 15px;
+ 
+    }  
+ 
+    div {
+ 
+        width: 100%;
+        box-sizing: border-box;
+ 
+    }
+}
+ 
+img{
+      width: 200px;
+      height: auto;
+      display: block;
+      margin: auto;
+   }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
